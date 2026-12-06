@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impact, Newsletters &amp; Press — DoctorNet India</title>
+  <meta name="description" content="Nine years of transparent impact (2017–2026), monthly Canva/PDF newsletters, press coverage in The Hindu & Vikatan, field visits, and Govt. health insurance guides." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Noto+Sans+Tamil:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <script src="js/config.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/utils.js" defer></script>
+  <script src="js/chrome.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="impact">
+  <div id="siteChromeHeader"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <p class="eyebrow eyebrow--muted">Accountability &amp; Stories · 2017 – 2026</p>
+        <h1 class="page-hero__title">Nine Years of Transparent Impact</h1>
+        <p class="page-hero__lead">
+          Explore annual impact reports, monthly Canva &amp; PDF newsletters, regional and national press coverage, field visit journals, and Tamil Nadu government health insurance resources.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="impact">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="segmented-tabs" id="impactModeTabs" role="tablist" aria-label="Impact sections">
+            <button type="button" class="seg-tab is-active" role="tab" aria-selected="true" data-mode="reports">Annual Reports</button>
+            <button type="button" class="seg-tab" role="tab" aria-selected="false" data-mode="newsletters">Monthly Newsletters</button>
+            <button type="button" class="seg-tab" role="tab" aria-selected="false" data-mode="press">In the Press</button>
+            <button type="button" class="seg-tab" role="tab" aria-selected="false" data-mode="journal">Field Visits &amp; Schemes</button>
+          </div>
+          <a href="update.html" class="btn btn--outline btn--sm">+ Volunteer Update Studio</a>
+        </div>
+
+        <!-- PANEL 1: Annual Reports (2017–2026) -->
+        <div class="impact-mode-panel" id="panel-reports" role="tabpanel">
+          <div class="timeline-shell">
+            <div class="timeline-chart-card">
+              <div class="timeline-chart-card__head">
+                <h3>Patients Guided by Period</h3>
+                <span class="chart-hint">Click any bar or year to explore report</span>
+              </div>
+              <div class="bar-chart" id="timelineChart" role="group" aria-label="Annual patients guided chart"></div>
+              <div class="archive-links">
+                <a href="https://docs.google.com/spreadsheets/d/142EJlGfv2wHe3t5dZ1f6K0mEF8RANmwimVV6QnPKVGo/edit" target="_blank" rel="noopener" class="archive-pill">
+                  ↗ 2020 Patients Sheet
+                </a>
+                <a href="https://drive.google.com/file/d/1BUfWbkU_ULe5H16exKr7GmomgGAZhIQk/view?usp=sharing" target="_blank" rel="noopener" class="archive-pill">
+                  ↗ Dec 2019 Newsletter (PDF)
+                </a>
+              </div>
+            </div>
+            <div class="timeline-detail" id="timelineDetail" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <!-- PANEL 2: Monthly & Annual Newsletters (Google Sheets / AppSheet + Canva Ready) -->
+        <div class="impact-mode-panel" id="panel-newsletters" role="tabpanel" hidden>
+          <div class="newsletter-banner">
+            <div>
+              <span class="eyebrow eyebrow--muted" style="margin-bottom:0.3rem">Canva · PDF · Video · Live Google Sheets &amp; AppSheet Sync</span>
+              <h3>Monthly &amp; Annual Newsletters</h3>
+              <p>Every new newsletter row added by volunteers in Google Sheets or AppSheet appears here automatically — with built-in interactive Canva viewing.</p>
+            </div>
+            <a href="update.html" class="btn btn--primary btn--sm">+ Add Newsletter</a>
+          </div>
+          <div class="newsletter-grid" id="newsletterGrid"></div>
+        </div>
+
+        <!-- PANEL 3: In the Press -->
+        <div class="impact-mode-panel" id="panel-press" role="tabpanel" hidden>
+          <div class="press-grid" id="pressGrid"></div>
+          <div class="press-video-bar">
+            <div>
+              <span class="eyebrow eyebrow--muted">Video Highlight · August 2026</span>
+              <h3>Differently Abled Support Group Meet</h3>
+              <p>A joyful gathering celebrating community dignity, rehabilitation, and peer leadership.</p>
+            </div>
+            <button type="button" class="btn btn--primary js-open-video" data-video-id="nIcKw-zncBc" data-video-title="Differently Abled Support Group Meet — Aug 2026">
+              ▶ Watch Highlight Video
+            </button>
+          </div>
+        </div>
+
+        <!-- PANEL 4: Field Visits & Govt. Schemes -->
+        <div class="impact-mode-panel" id="panel-journal" role="tabpanel" hidden>
+          <div class="journal-layout">
+            <div class="milestones-list" id="milestonesList"></div>
+            <aside class="schemes-box">
+              <p class="eyebrow eyebrow--muted">Public Schemes &amp; Free Care</p>
+              <h3>Govt. Health Insurance &amp; Partner Hospitals</h3>
+              <p>
+                We help families unlock entitlements under <strong>TN CMCHIS</strong> and <strong>Ayushman Bharat</strong>, complemented by compassionate free-care programs at partner hospitals:
+              </p>
+              <ul class="schemes-list">
+                <li><strong>Kauvery Hospital, Chennai</strong> — Free newborn brain &amp; spine surgery</li>
+                <li><strong>Ganga Hospital, Coimbatore</strong> — Free burn care &amp; rehabilitation support</li>
+              </ul>
+              <div class="schemes-links">
+                <a href="https://www.cmchistn.com/" target="_blank" rel="noopener" class="btn btn--outline btn--sm">TN CMCHIS Official Portal ↗</a>
+                <a href="https://www.cmchistn.com/circular/FAQ_tamil.pdf" target="_blank" rel="noopener" class="btn btn--outline btn--sm">CMCHIS Tamil FAQ (PDF) ↗</a>
+                <a href="https://mera.pmjay.gov.in/" target="_blank" rel="noopener" class="btn btn--outline btn--sm">Ayushman Bharat (Helpline 14555) ↗</a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteChromeFooter"></div>
+</body>
+</html>

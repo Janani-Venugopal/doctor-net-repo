@@ -1,0 +1,90 @@
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .hero__grid,
+  .program-explorer,
+  .reach-grid,
+  .donate-card,
+  .timeline-shell,
+  .journal-layout,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .impact-ledger {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  .ledger-item {
+    border-right: none;
+    border-bottom: 1px solid var(--border-hairline);
+    padding-bottom: 1rem;
+  }
+
+  .ledger-item:nth-last-child(-n+2) {
+    border-bottom: none;
+    padding-bottom: 0.25rem;
+  }
+
+  .pathway-grid,
+  .quotes-grid,
+  .press-grid,
+  .newsletter-grid,
+  .explore-grid,
+  .video-cards-grid,
+  .trustees-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .site-nav,
+  .header-actions .btn {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .appeals-grid,
+  .past-appeals__grid,
+  .founders-grid,
+  .pathway-grid,
+  .quotes-grid,
+  .press-grid,
+  .newsletter-grid,
+  .explore-grid,
+  .video-cards-grid,
+  .trustees-grid,
+  .onboarding-steps,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tier-selector {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .timeline-detail__metrics,
+  .program-stats-row {
+    grid-template-columns: 1fr;
+  }
+
+  .urgent-ribbon__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+
+  .hero-frame__note {
+    margin-left: 0;
+  }
+}

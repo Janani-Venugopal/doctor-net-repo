@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Work &amp; Reach — DoctorNet India</title>
+  <meta name="description" content="Explore DoctorNet India's five pillars of care—Curative Health Guidance, Support Groups, 89 Coimbatore PHCs, Mental & School Health, COVID-19 Relief—and 25+ districts served." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Noto+Sans+Tamil:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <script src="js/config.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/utils.js" defer></script>
+  <script src="js/chrome.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="work">
+  <div id="siteChromeHeader"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <p class="eyebrow eyebrow--muted">Five Pillars of Care</p>
+        <h1 class="page-hero__title">Beyond Curative Guidance</h1>
+        <p class="page-hero__lead">
+          From specialist medical navigation and recovered-patient support groups to 89 Coimbatore PHCs, community mental health, and pandemic relief across Tamil Nadu and Kerala.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive 5-Program Explorer -->
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="program-explorer">
+          <div class="program-tabs" id="programTabs" role="tablist" aria-label="DoctorNet India programs"></div>
+          <div class="program-panel" id="programPanel" role="tabpanel" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 25+ District Map -->
+    <section class="section section--sage" id="reach">
+      <div class="container">
+        <div class="reach-grid">
+          <div class="reach-map-card">
+            <div class="reach-map-card__head">
+              <div>
+                <p class="eyebrow eyebrow--muted">Geographic Footprint</p>
+                <h2 class="section-title section-title--sm">25+ Districts Across Tamil Nadu &amp; Kerala</h2>
+              </div>
+              <div class="filter-pills" id="mapFilterPills" role="group" aria-label="Filter districts">
+                <button type="button" class="pill is-active" data-filter="all">All (25)</button>
+                <button type="button" class="pill" data-filter="tn">Tamil Nadu (19)</button>
+                <button type="button" class="pill" data-filter="tribal">Tribal &amp; Kerala (6)</button>
+              </div>
+            </div>
+
+            <div class="map-canvas-wrap">
+              <svg id="southIndiaMap" viewBox="0 0 420 500" class="south-india-svg" role="img" aria-label="Interactive map of 25 districts served across Tamil Nadu and Kerala">
+                <defs>
+                  <linearGradient id="tnFill" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#E7F0E9" />
+                    <stop offset="100%" stop-color="#D7E6DA" />
+                  </linearGradient>
+                  <linearGradient id="klFill" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#F6E9DF" />
+                    <stop offset="100%" stop-color="#EED8C8" />
+                  </linearGradient>
+                </defs>
+
+                <text x="348" y="218" class="map-sea-label" transform="rotate(90 348 218)">BAY OF BENGAL</text>
+                <text x="38" y="340" class="map-sea-label" transform="rotate(-76 38 340)">ARABIAN SEA</text>
+
+                <path class="map-state map-state--kl" d="M62,152 L88,162 L106,184 L118,214 L132,248 L142,292 L152,338 L158,386 L154,432 L144,458 L128,448 L112,412 L94,366 L80,318 L72,262 L62,210 Z" fill="url(#klFill)" stroke="#D9B7A2" stroke-width="1.5" />
+                <path class="map-state map-state--tn" d="M236,54 L288,52 L338,62 L344,96 L332,140 L318,184 L322,232 L326,274 L300,298 L280,316 L264,344 L250,378 L226,416 L194,458 L168,478 L152,464 L154,432 L158,386 L152,338 L142,292 L132,248 L118,214 L106,184 L136,162 L166,144 L196,120 L216,84 Z" fill="url(#tnFill)" stroke="#9BB6A2" stroke-width="1.6" />
+                <path d="M108,188 C126,225 142,272 152,336 C158,376 156,422 152,452" fill="none" stroke="#C9551E" stroke-width="1.4" stroke-dasharray="3 4" opacity="0.55" />
+
+                <text x="238" y="156" class="map-region-label">TAMIL NADU</text>
+                <text x="88" y="346" class="map-region-label map-region-label--kl" transform="rotate(-76 88 346)">KERALA</text>
+                <g id="mapMarkers"></g>
+              </svg>
+
+              <div class="map-legend">
+                <span class="legend-item"><span class="legend-dot legend-dot--tn"></span>Tamil Nadu Districts</span>
+                <span class="legend-item"><span class="legend-dot legend-dot--tribal"></span>Tribal Belts &amp; Kerala</span>
+                <span class="legend-hint">Hover or tap any dot to inspect</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reach-info">
+            <div class="district-spotlight" id="districtSpotlight" aria-live="polite"></div>
+
+            <div class="quick-hubs">
+              <p class="quick-hubs__label">Jump to key hubs</p>
+              <div class="quick-hubs__chips" id="quickHubChips"></div>
+            </div>
+
+            <div class="ecosystem-box" style="background:var(--bg-white);border:1px solid var(--border-hairline)">
+              <h3 class="ecosystem-box__title">Trusted Partner Ecosystem</h3>
+              <p class="ecosystem-box__copy">
+                Working hand-in-hand with charitable hospitals, tribal health initiatives, grassroots NGOs, and public health centres — aligned with <strong>UN SDG 3 (Good Health &amp; Well-Being)</strong>.
+              </p>
+              <div class="partner-tags">
+                <span>CMC Vellore</span>
+                <span>ASHWINI Gudalur</span>
+                <span>Payir</span>
+                <span>AID India</span>
+                <span>KC Patty PHC</span>
+                <span>CFH Oddanchatram</span>
+                <span>Ganga Hospital</span>
+                <span>Kauvery Hospital</span>
+                <span>THI Sittilingi</span>
+                <span>India Nirman Sangh</span>
+                <span>Ekam Foundation</span>
+                <span>89 Coimbatore PHCs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteChromeFooter"></div>
+</body>
+</html>

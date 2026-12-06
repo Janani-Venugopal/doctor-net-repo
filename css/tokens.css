@@ -1,0 +1,46 @@
+/* ==========================================================================
+   DoctorNet India — Warm Editorial NGO Design System
+   Palette: Alabaster Paper, Botanical Sage, Deep Forest Pine, Terracotta Ochre
+   Principles: Breathing whitespace, humane clarity, tactile interactivity
+   ========================================================================== */
+
+:root {
+  --bg-paper: #faf8f4;
+  --bg-white: #ffffff;
+  --bg-sage: #eff5f0;
+  --bg-sage-deep: #e2ece4;
+  --bg-forest: #173623;
+  --bg-forest-card: #1f452e;
+  --bg-footer: #11271a;
+
+  --ink-primary: #1a261f;
+  --ink-secondary: #4e5d54;
+  --ink-muted: #6c7a71;
+  --ink-light: #f6f4ef;
+  --ink-light-muted: rgba(246, 244, 239, 0.78);
+
+  --accent: #c9551e;
+  --accent-hover: #ae4514;
+  --accent-soft: #fdf1ea;
+  --accent-border: #efc8b4;
+
+  --forest-accent: #225435;
+  --border-hairline: #e2e7e2;
+  --border-strong: #cdd7cf;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 10px 30px rgba(23, 54, 35, 0.06);
+  --shadow-card: 0 16px 40px rgba(23, 54, 35, 0.08);
+  --shadow-modal: 0 28px 80px rgba(10, 24, 15, 0.35);
+
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-tamil: "Noto Sans Tamil", "Plus Jakarta Sans", sans-serif;
+
+  --container: 1180px;
+  --section-pad: clamp(4.25rem, 7.5vw, 6.75rem);
+}

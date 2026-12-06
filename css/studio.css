@@ -1,0 +1,136 @@
+/* ==========================================================================
+   DoctorNet India — Volunteer Update Studio Styles (update.html)
+   ========================================================================== */
+
+.studio-wrap {
+  padding-block: 3rem 5rem;
+}
+
+.studio-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.studio-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.studio-card h2 {
+  font-size: 1.5rem;
+  color: var(--bg-forest);
+  margin-bottom: 0.4rem;
+}
+
+.studio-sub {
+  font-size: 0.93rem;
+  color: var(--ink-secondary);
+  margin-bottom: 1.4rem;
+}
+
+.studio-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.studio-guide-actions {
+  margin-top: 1.25rem;
+  display: flex;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.output-box {
+  margin-top: 1.25rem;
+  background: var(--bg-paper);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 1.15rem;
+  font-size: 0.85rem;
+}
+
+.output-box pre {
+  margin: 0.5rem 0 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.8rem;
+  color: var(--bg-forest);
+}
+
+.guide-step {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.guide-step:last-child {
+  border-bottom: none;
+}
+
+.guide-step strong {
+  color: var(--bg-forest);
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.guide-step p {
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+}
+
+.saved-list {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.saved-list__heading {
+  font-size: 0.86rem;
+  color: var(--bg-forest);
+}
+
+.saved-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--bg-sage);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+}
+
+.saved-item__actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+
+.saved-item__remove {
+  background: transparent;
+  border: none;
+  color: var(--ink-muted);
+  font-size: 0.82rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: 6px;
+}
+
+.saved-item__remove:hover {
+  color: var(--accent);
+  background: rgba(201, 85, 30, 0.08);
+}
+
+@media (max-width: 900px) {
+  .studio-grid {
+    grid-template-columns: 1fr;
+  }
+}

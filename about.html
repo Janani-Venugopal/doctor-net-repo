@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us &amp; Volunteers — DoctorNet India</title>
+  <meta name="description" content="Meet DoctorNet India's Co-Founders, Trustees, 30+ unpaid volunteers, and partner clinicians walking alongside rural and tribal families since 2017." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Noto+Sans+Tamil:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <script src="js/config.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/utils.js" defer></script>
+  <script src="js/chrome.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="about">
+  <div id="siteChromeHeader"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <p class="eyebrow eyebrow--muted">People &amp; Governance · Est. 2017</p>
+        <h1 class="page-hero__title">100% Volunteer-Run, Zero Paid Staff</h1>
+        <p class="page-hero__lead">
+          Carried forward daily by our Co-Founders, Trustees, 600+ empathetic doctors, and 30+ unpaid volunteers walking alongside rural and tribal families across Tamil Nadu and Kerala.
+        </p>
+      </div>
+    </section>
+
+    <!-- Co-Founders, Trustees & Kalpana Tribute -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow--muted">Leadership</p>
+          <h2 class="section-title">Co-Founders &amp; Trustees</h2>
+        </div>
+
+        <div class="founders-grid" id="foundersGrid"></div>
+        <div class="trustees-grid" id="trusteesGrid"></div>
+
+        <!-- Loving Tribute Banner to Mrs. Kalpana -->
+        <div class="tribute-banner">
+          <div class="tribute-banner__content">
+            <span class="tribute-tag">In Loving Memory · 4 July 2025</span>
+            <h3>Mrs. Kalpana — Six Years of Quiet Compassion</h3>
+            <p>
+              Kalpana volunteered for six years guiding hundreds of kidney patients with unwavering warmth. She passed away on 4 July 2025 after fighting Burkitt Lymphoma, leaving behind an enduring legacy of empathy at the heart of DoctorNet India.
+            </p>
+          </div>
+          <div class="tribute-banner__actions">
+            <button type="button" class="btn btn--outline btn--sm js-open-video" data-video-id="KtEtcyO_ITU" data-video-title="Remembering Mrs. Kalpana">
+              ▶ Watch Tribute Video
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 30+ Volunteer Directory -->
+    <section class="section section--sage" id="volunteers">
+      <div class="container">
+        <div class="volunteer-directory" style="margin-top:0">
+          <div class="volunteer-directory__head">
+            <div>
+              <p class="eyebrow eyebrow--muted">Our Backbone</p>
+              <h3>Meet Our 30+ Field &amp; Care Volunteers</h3>
+              <p>Select a care circle to meet the unpaid volunteers accompanying rural and tribal families every day.</p>
+            </div>
+            <div class="filter-pills" id="volunteerFilters" role="group" aria-label="Filter volunteer groups">
+              <button type="button" class="pill is-active" data-group="navigation">Navigation &amp; Insurance (10)</button>
+              <button type="button" class="pill" data-group="renal">Renal Support (5)</button>
+              <button type="button" class="pill" data-group="cancer">Cancer Support (5)</button>
+              <button type="button" class="pill" data-group="abled">Differently Abled (3)</button>
+              <button type="button" class="pill" data-group="outreach">Field &amp; Tribal (9)</button>
+            </div>
+          </div>
+
+          <div class="volunteer-grid" id="volunteerGrid" aria-live="polite"></div>
+
+          <div class="onboarding-strip">
+            <div class="onboarding-strip__head">
+              <strong>How Volunteering Works</strong>
+              <span>No medical degree needed · Flexible remote or field hours · <a href="contact.html" class="text-link">Join Us &rarr;</a></span>
+            </div>
+            <div class="onboarding-steps">
+              <span><em>01</em> Reach out via WhatsApp / Email</span>
+              <span><em>02</em> Intro call with Aravindan or Abirami</span>
+              <span><em>03</em> Shadow an experienced volunteer</span>
+              <span><em>04</em> Take on your first patient case</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials & Video Messages -->
+    <section class="section" id="voices">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow eyebrow--muted">Testimonials</p>
+            <h2 class="section-title">Trusted by Clinicians &amp; Grassroots Leaders</h2>
+          </div>
+          <div class="filter-pills" id="testimonialFilters" role="group" aria-label="Filter endorsements">
+            <button type="button" class="pill is-active" data-cat="featured">Featured</button>
+            <button type="button" class="pill" data-cat="hospitals">Hospitals &amp; Doctors</button>
+            <button type="button" class="pill" data-cat="tribal">Tribal Health</button>
+            <button type="button" class="pill" data-cat="grassroots">Grassroots NGOs</button>
+          </div>
+        </div>
+
+        <div class="quotes-grid" id="quotesGrid" aria-live="polite"></div>
+
+        <div class="video-row-wrap">
+          <div class="video-row-head">
+            <h3>Video Messages From Our Community</h3>
+            <span>Click any message to play</span>
+          </div>
+          <div class="video-cards-grid" id="videoCardsGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteChromeFooter"></div>
+</body>
+</html>

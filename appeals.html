@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Urgent Appeals &amp; Donate — DoctorNet India</title>
+  <meta name="description" content="Support hospital-verified leukemia appeals (Ms. Jisha & Miss. Mowshika) and transparent, 100% volunteer-run patient care through DoctorNet India." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Noto+Sans+Tamil:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <script src="js/config.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/utils.js" defer></script>
+  <script src="js/chrome.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="appeals">
+  <div id="siteChromeHeader"></div>
+
+  <main id="main">
+    <!-- Deep Forest Active Appeals Hero Band -->
+    <section class="section section--forest" id="appeals">
+      <div class="container">
+        <div class="appeals-header">
+          <div>
+            <p class="eyebrow eyebrow--light">Verified Active Appeals · Nov 2025</p>
+            <h1 class="section-title section-title--light">Urgent Support Needed for Cancer Care</h1>
+          </div>
+          <div class="coordinator-pill">
+            <span class="coordinator-pill__label">Hospital-Verified Cases · Coordinated by</span>
+            <strong>Mrs. Rajalakshmi</strong>
+            <a href="https://wa.me/919500979989" target="_blank" rel="noopener" class="coordinator-pill__link">WhatsApp +91 95009 79989 &rarr;</a>
+          </div>
+        </div>
+
+        <div class="appeals-grid" id="appealsGrid">
+          <article class="appeal-card">
+            <div class="appeal-card__top">
+              <span class="appeal-tag">Acute Myeloid Leukemia</span>
+              <span class="appeal-age">Age 19</span>
+            </div>
+            <h2 class="appeal-card__name">Ms. Jisha</h2>
+            <p class="appeal-card__hospital">Adyar Cancer Institute, Chennai</p>
+            <p class="appeal-card__story">
+              Raised by her aunt after losing her mother at age 2, Jisha is undergoing intensive treatment for Acute Myeloid Leukemia and urgently needs community support to continue her care.
+            </p>
+            <div class="appeal-progress">
+              <div class="appeal-progress__numbers">
+                <span><strong>~₹50,000</strong> collected so far</span>
+                <span>Goal: <strong>₹8,00,000</strong></span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="6" aria-valuemin="0" aria-valuemax="100" aria-label="6% of Rs. 8 Lakhs collected for Ms. Jisha">
+                <div class="progress-fill" style="width: 6.25%"></div>
+              </div>
+            </div>
+            <div class="appeal-card__actions">
+              <a href="https://wa.me/919500979989?text=Hello%20Mrs.%20Rajalakshmi%2C%20I%20would%20like%20to%20support%20Ms.%20Jisha's%20AML%20treatment%20appeal%20through%20DoctorNet%20India." target="_blank" rel="noopener" class="btn btn--primary">Support Jisha via Coordinator</a>
+              <a href="#donate" class="btn btn--ghost-light">Pledge Online</a>
+            </div>
+          </article>
+
+          <article class="appeal-card">
+            <div class="appeal-card__top">
+              <span class="appeal-tag">Acute Myeloblastic Leukemia</span>
+              <span class="appeal-age">Age 14</span>
+            </div>
+            <h2 class="appeal-card__name">Miss. Mowshika</h2>
+            <p class="appeal-card__hospital">PSG Hospital, Coimbatore</p>
+            <p class="appeal-card__story">
+              Undergoing chemotherapy and preparing for a life-saving Bone Marrow Transplantation at PSG Hospital. Her father works as a TNSTC bus driver and cannot shoulder the costs alone.
+            </p>
+            <div class="appeal-progress">
+              <div class="appeal-progress__numbers">
+                <span>Urgent BMT &amp; Chemotherapy</span>
+                <span>Estimated Need: <strong>₹20,00,000</strong></span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100" aria-label="Urgent fundraising open for Miss. Mowshika">
+                <div class="progress-fill progress-fill--urgent" style="width: 10%"></div>
+              </div>
+            </div>
+            <div class="appeal-card__actions">
+              <a href="https://wa.me/919500979989?text=Hello%20Mrs.%20Rajalakshmi%2C%20I%20would%20like%20to%20support%20Miss.%20Mowshika's%20leukemia%20treatment%20appeal%20through%20DoctorNet%20India." target="_blank" rel="noopener" class="btn btn--primary">Support Mowshika via Coordinator</a>
+              <a href="#donate" class="btn btn--ghost-light">Pledge Online</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="past-appeals">
+          <button type="button" class="past-appeals__toggle" id="pastAppealsToggle" aria-expanded="false" aria-controls="pastAppealsBody">
+            <span id="pastAppealsCount">Past Appeals &amp; Verified Outcomes (2)</span>
+            <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <div class="past-appeals__body" id="pastAppealsBody" hidden>
+            <div class="past-appeals__grid" id="pastAppealsGrid">
+              <div class="past-outcome">
+                <span class="outcome-badge outcome-badge--success">Completed Successfully · Dec 2022</span>
+                <h4>3-Year-Old Girl Heart Surgery</h4>
+                <p>Raised emergency support for a 3-year-old girl near Dharapuram. Operated on by Dr. Vijay Kumar at GKNM Hospital on 7 Dec 2022 — the surgery succeeded and she recovered well.</p>
+              </div>
+              <div class="past-outcome">
+                <span class="outcome-badge outcome-badge--memorial">In Loving Memory · Aug 2024 – 4 July 2025</span>
+                <h4>Mrs. Kalpana</h4>
+                <p>A devoted DoctorNet volunteer for 6 years and mother of an infant, Kalpana fought Burkitt Lymphoma bravely for a year with overwhelming supporter kindness toward her PSG Hospital care before passing away on 4 July 2025.</p>
+                <button type="button" class="text-link-light js-open-video" data-video-id="ZegTwF19xi8" data-video-title="DoctorNet Volunteer Kalpana — 2023">
+                  ▶ Watch Kalpana's 2023 Story
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparent Giving Impact Calculator -->
+    <section class="section" id="donate">
+      <div class="container">
+        <div class="donate-card">
+          <div class="donate-card__left">
+            <p class="eyebrow eyebrow--muted">Transparent Giving</p>
+            <h2 class="section-title section-title--sm">What Your Giving Makes Possible</h2>
+            <p class="donate-card__copy">
+              DoctorNet India is <strong>100% volunteer-run with zero paid staff</strong>. Every contribution goes directly toward patient care, transport, diagnostics, and hospital co-funding — endorsed by CMC Vellore, ASHWINI Gudalur, Ganga Hospital, and CFH Oddanchatram.
+            </p>
+
+            <div class="tier-selector" id="tierSelector" role="group" aria-label="Choose a giving level to see its impact"></div>
+
+            <div class="custom-amount-row">
+              <label for="customAmountInput" class="custom-amount-label">Or enter any amount (₹):</label>
+              <input type="number" id="customAmountInput" min="100" step="100" placeholder="e.g. 5000" inputmode="numeric" />
+            </div>
+          </div>
+
+          <div class="donate-card__right">
+            <div class="impact-preview" id="impactPreview" aria-live="polite"></div>
+
+            <div class="donate-actions">
+              <button type="button" class="btn btn--primary btn--lg js-open-form" data-form="pledge">
+                Open 2026 Pledge Form
+              </button>
+              <a href="https://wa.me/919944622570?text=Hello%20Aravindan%20%2F%20Abirami%2C%20I%20would%20like%20to%20support%20DoctorNet%20India%20or%20discuss%20directed%20patient%20care." target="_blank" rel="noopener" class="btn btn--outline btn--lg">
+                WhatsApp for Directed / CSR Support
+              </a>
+            </div>
+            <p class="donate-footnote">
+              Direct contact: Aravindan / Abirami · <a href="tel:+919944622570">+91 99446 22570</a> · <a href="mailto:doctornet.india@gmail.com">doctornet.india@gmail.com</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteChromeFooter"></div>
+</body>
+</html>

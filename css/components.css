@@ -1,0 +1,312 @@
+/* ==========================================================================
+   Buttons & Pills
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-size: 0.94rem;
+  border-radius: var(--radius-pill);
+  padding: 0.72rem 1.4rem;
+  border: 1.5px solid transparent;
+  transition: transform 0.18s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn--sm {
+  padding: 0.55rem 1.15rem;
+  font-size: 0.875rem;
+}
+
+.btn--lg {
+  padding: 0.9rem 1.7rem;
+  font-size: 0.98rem;
+}
+
+.btn--primary {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(201, 85, 30, 0.22);
+}
+
+.btn--primary:hover {
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+.btn--outline {
+  background: transparent;
+  border-color: var(--border-strong);
+  color: var(--bg-forest);
+}
+
+.btn--outline:hover {
+  border-color: var(--bg-forest);
+  background: rgba(23, 54, 35, 0.04);
+}
+
+.btn--ghost-light {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.26);
+  color: #fff;
+}
+
+.btn--ghost-light:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.pill {
+  background: var(--bg-white);
+  border: 1px solid var(--border-hairline);
+  color: var(--ink-secondary);
+  padding: 0.48rem 0.95rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.pill:hover {
+  border-color: var(--bg-forest);
+  color: var(--bg-forest);
+}
+
+.pill.is-active {
+  background: var(--bg-forest);
+  border-color: var(--bg-forest);
+  color: #fff;
+}
+
+/* ==========================================================================
+   Modals & Toast
+   ========================================================================== */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(12, 27, 18, 0.72);
+  backdrop-filter: blur(6px);
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+}
+
+.modal-backdrop[hidden] {
+  display: none;
+}
+
+.modal-box {
+  background: var(--bg-white);
+  border-radius: var(--radius-lg);
+  width: min(860px, 100%);
+  overflow: hidden;
+  box-shadow: var(--shadow-modal);
+}
+
+.modal-box--form {
+  width: min(720px, 100%);
+}
+
+.modal-head {
+  padding: 1.15rem 1.5rem;
+  border-bottom: 1px solid var(--border-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.modal-head h3 {
+  font-size: 1.2rem;
+  color: var(--bg-forest);
+}
+
+.modal-ext-link {
+  font-size: 0.82rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.modal-close {
+  background: var(--bg-paper);
+  border: 1px solid var(--border-hairline);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 1.35rem;
+  line-height: 1;
+  color: var(--ink-primary);
+}
+
+.video-frame-wrap {
+  aspect-ratio: 16 / 9;
+  background: #0d1510;
+}
+
+.video-frame-wrap iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.form-frame-wrap {
+  height: min(74vh, 660px);
+  background: var(--bg-paper);
+}
+
+.form-frame-wrap iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.toast {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 400;
+  background: var(--bg-forest);
+  color: #fff;
+  padding: 0.8rem 1.25rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.88rem;
+  font-weight: 500;
+  box-shadow: var(--shadow-card);
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.explore-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.explore-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-soft);
+  border-color: var(--bg-forest);
+}
+
+.explore-card__tag {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.explore-card h3 {
+  font-size: 1.38rem;
+  color: var(--bg-forest);
+}
+
+.explore-card p {
+  font-size: 0.94rem;
+  color: var(--ink-secondary);
+  flex: 1;
+}
+
+.explore-card__cta {
+  margin-top: 0.6rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--bg-forest);
+}
+
+.explore-card:hover .explore-card__cta {
+  color: var(--accent);
+}
+
+.cta-strip {
+  background: var(--bg-forest);
+  color: var(--ink-light);
+  border-radius: var(--radius-lg);
+  padding: clamp(2rem, 4vw, 3rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.75rem;
+  flex-wrap: wrap;
+}
+
+.cta-strip h2 {
+  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+  color: #fff;
+}
+
+.cta-strip p {
+  margin-top: 0.5rem;
+  color: var(--ink-light-muted);
+  max-width: 54ch;
+}
+
+.cta-strip__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+/* ==========================================================================
+   404 Not Found State
+   ========================================================================== */
+
+.not-found {
+  padding-block: clamp(4.5rem, 10vw, 7.5rem);
+  text-align: center;
+}
+
+.not-found__card {
+  max-width: 620px;
+  margin-inline: auto;
+  background: var(--bg-white);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  padding: clamp(2.25rem, 5vw, 3.5rem);
+  box-shadow: var(--shadow-soft);
+}
+
+.not-found__code {
+  font-family: var(--font-serif);
+  font-size: clamp(3.25rem, 8vw, 5rem);
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 0.75rem;
+}
+
+.not-found__copy {
+  margin-top: 0.9rem;
+  color: var(--ink-secondary);
+}
+
+.not-found__actions {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Collaborate — DoctorNet India</title>
+  <meta name="description" content="Refer a patient, join as a volunteer, or partner as a doctor, psychologist, or hospital with DoctorNet India across Tamil Nadu and Kerala." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Noto+Sans+Tamil:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <script src="js/config.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/utils.js" defer></script>
+  <script src="js/chrome.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="contact">
+  <div id="siteChromeHeader"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <p class="eyebrow eyebrow--muted">Join the Movement</p>
+        <h1 class="page-hero__title">Contact &amp; Collaborate</h1>
+        <p class="page-hero__lead">
+          Refer a rural or tribal patient, volunteer your time (no medical degree required), or partner with us as a doctor, psychologist, hospital, or grassroots NGO.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-info__top">
+              <p class="eyebrow eyebrow--muted">Direct Reach</p>
+              <div class="lang-toggle" role="group" aria-label="Toggle Tamil invitation">
+                <button type="button" class="lang-btn is-active" data-lang="en">English</button>
+                <button type="button" class="lang-btn" data-lang="ta">தமிழ்</button>
+              </div>
+            </div>
+
+            <h2 class="section-title section-title--sm">Speak Directly With Our Co-Founders</h2>
+
+            <p class="contact-copy" id="contactCopyEn">
+              We welcome doctors, psychologists, pharmacies, grassroots NGOs, hospitals offering subsidized care (TN CMCHIS / Ayushman Bharat), and compassionate volunteers across Tamil Nadu and Kerala.
+            </p>
+            <p class="contact-copy contact-copy--tamil" id="contactCopyTa" lang="ta" hidden>
+              நீங்கள் சமூக பொருளாதார ரீதியில் பின் தங்கியுள்ளவர்களுக்கு உதவும் அமைப்பைச் சார்ந்தவரா? அல்லது, மருத்துவரா? கீழே உள்ள படிவத்தில் தங்கள் விவரங்கள் கொடுக்கவும் அல்லது <strong>+91 99446 22570</strong> என்ற எண்ணில் தொடர்பு கொள்ளவும். நன்றி!
+            </p>
+
+            <div class="contact-channels">
+              <div class="channel-row">
+                <span class="channel-row__label">Phone / WhatsApp (Aravindan &amp; Abirami)</span>
+                <div class="channel-row__val">
+                  <a href="tel:+919944622570">+91 99446 22570</a>
+                  <span class="dot-sep" aria-hidden="true">·</span>
+                  <a href="https://wa.me/919442639490" target="_blank" rel="noopener">+91 94426 39490 (WhatsApp)</a>
+                </div>
+              </div>
+
+              <div class="channel-row">
+                <span class="channel-row__label">Urgent Appeals Coordinator (Mrs. Rajalakshmi)</span>
+                <div class="channel-row__val">
+                  <a href="https://wa.me/919500979989" target="_blank" rel="noopener">+91 95009 79989 (WhatsApp)</a>
+                </div>
+              </div>
+
+              <div class="channel-row">
+                <span class="channel-row__label">Email</span>
+                <div class="channel-row__val">
+                  <a href="mailto:doctornet.india@gmail.com">doctornet.india@gmail.com</a>
+                  <button type="button" class="copy-chip" data-copy="doctornet.india@gmail.com">Copy</button>
+                </div>
+              </div>
+
+              <div class="channel-row">
+                <span class="channel-row__label">Hospitals &amp; Subsidized Schemes</span>
+                <div class="channel-row__val">
+                  <a href="https://tiny.cc/hospital_schemes" target="_blank" rel="noopener">Open Hospital Partnership Form ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Quick Connect Composer -->
+          <div class="connect-card">
+            <h2 class="connect-card__title">Start a Conversation</h2>
+            <p class="connect-card__sub">Choose how you'd like to connect — we'll prepare a clean message straight to Aravindan &amp; Abirami, or you can fill our official form.</p>
+
+            <div class="connect-modes" id="connectModes" role="group" aria-label="Inquiry type">
+              <button type="button" class="pill is-active" data-intent="Refer a Patient">Refer a Patient</button>
+              <button type="button" class="pill" data-intent="Volunteer With Us">Volunteer</button>
+              <button type="button" class="pill" data-intent="Doctor / Hospital Partner">Doctor / Hospital</button>
+            </div>
+
+            <form class="connect-form" id="connectForm">
+              <div class="field">
+                <label for="cfName">Your Name</label>
+                <input type="text" id="cfName" placeholder="e.g. Dr. Karthik / Meena" required />
+              </div>
+              <div class="field">
+                <label for="cfLocation">District / Organization</label>
+                <input type="text" id="cfLocation" placeholder="e.g. Coimbatore / Rural PHC / Individual" />
+              </div>
+              <div class="field">
+                <label for="cfMessage">How can we help or collaborate?</label>
+                <textarea id="cfMessage" rows="3" placeholder="Briefly share patient context, availability, or partnership interest..."></textarea>
+              </div>
+              <div class="connect-form__actions">
+                <button type="submit" class="btn btn--primary">Send via WhatsApp &rarr;</button>
+                <button type="button" class="btn btn--outline" id="sendEmailBtn">Send via Email</button>
+              </div>
+            </form>
+
+            <div class="connect-card__alt">
+              <span>Prefer Google Forms?</span>
+              <button type="button" class="text-link js-open-form" data-form="volunteer">Open Official Volunteer &amp; Contact Form ↗</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteChromeFooter"></div>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Volunteer Update Studio — DoctorNet India</title>
+  <meta name="description" content="Zero-code Volunteer Update Studio for publishing monthly Canva/PDF/Video newsletters and field visit stories to DoctorNet India." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/studio.css" />
+  <script src="js/utils.js" defer></script>
+  <script src="js/studio.js" defer></script>
+</head>
+<body data-page="studio">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand__text">
+          <span class="brand__name">DoctorNet India</span>
+          <span class="brand__meta">Volunteer Update Studio</span>
+        </span>
+      </a>
+      <a href="impact.html#newsletters" class="btn btn--outline btn--sm">&larr; Back to Impact &amp; Newsletters</a>
+    </div>
+  </header>
+
+  <main id="main" class="container studio-wrap">
+    <div class="section-head">
+      <p class="eyebrow eyebrow--muted">Zero-Code Content Publishing</p>
+      <h1 class="section-title">Update Newsletters &amp; Field Visits</h1>
+      <p class="section-subtitle">
+        Add a monthly Canva/PDF/Video newsletter or a new field visit story in seconds. Preview it live on the website immediately, or copy a single row into your linked Google Sheet to publish globally.
+      </p>
+    </div>
+
+    <div class="studio-grid">
+      <section class="studio-card">
+        <div class="studio-tabs" role="tablist" aria-label="Content type">
+          <button type="button" class="pill is-active" id="tabNewsletter" role="tab" aria-selected="true" aria-controls="newsletterForm">+ Monthly Newsletter (Canva / PDF)</button>
+          <button type="button" class="pill" id="tabVisit" role="tab" aria-selected="false" aria-controls="visitForm">+ Field Visit / Milestone</button>
+        </div>
+
+        <!-- Newsletter Form -->
+        <form id="newsletterForm" class="connect-form" role="tabpanel" aria-labelledby="tabNewsletter">
+          <div class="field">
+            <label for="nlDate">Month / Period</label>
+            <input type="text" id="nlDate" placeholder="e.g. May 2026" required />
+          </div>
+          <div class="field">
+            <label for="nlTitle">Newsletter Title</label>
+            <input type="text" id="nlTitle" placeholder="e.g. May 2026 Field Digest" required />
+          </div>
+          <div class="field">
+            <label for="nlPatients">Key Figures (optional)</label>
+            <input type="text" id="nlPatients" placeholder="e.g. 42 patients · ₹2.4L subsidy" />
+          </div>
+          <div class="field">
+            <label for="nlCanva">Canva Share / View Link (optional — auto-embeds!)</label>
+            <input type="url" id="nlCanva" placeholder="https://www.canva.com/design/.../view" />
+          </div>
+          <div class="field">
+            <label for="nlPdf">Google Drive PDF Link (optional)</label>
+            <input type="url" id="nlPdf" placeholder="https://drive.google.com/file/d/.../view" />
+          </div>
+          <div class="field">
+            <label for="nlVideo">YouTube Video ID or Link (optional)</label>
+            <input type="text" id="nlVideo" placeholder="e.g. lzcfrE96cLA or https://youtu.be/..." />
+          </div>
+          <div class="field">
+            <label for="nlSummary">Short Summary (1–2 sentences)</label>
+            <textarea id="nlSummary" rows="2" placeholder="Highlight key patient stories, camps, or support group meets..." required></textarea>
+          </div>
+          <div class="connect-form__actions">
+            <button type="submit" class="btn btn--primary">Save &amp; Preview on Site</button>
+            <button type="button" class="btn btn--outline" id="copyNlRow">Copy Google Sheet Row</button>
+          </div>
+        </form>
+
+        <!-- Field Visit Form -->
+        <form id="visitForm" class="connect-form" role="tabpanel" aria-labelledby="tabVisit" hidden>
+          <div class="field">
+            <label for="fvDate">Date</label>
+            <input type="text" id="fvDate" placeholder="e.g. May 2026" required />
+          </div>
+          <div class="field">
+            <label for="fvLocation">Location (optional)</label>
+            <input type="text" id="fvLocation" placeholder="e.g. Sathyamangalam / Coimbatore" />
+          </div>
+          <div class="field">
+            <label for="fvTitle">Field Visit / Event Title</label>
+            <input type="text" id="fvTitle" placeholder="e.g. Tribal Outreach Visit" required />
+          </div>
+          <div class="field">
+            <label for="fvSummary">Story &amp; Key Outcomes</label>
+            <textarea id="fvSummary" rows="3" placeholder="Share who participated, communities met, and referrals established..." required></textarea>
+          </div>
+          <div class="field">
+            <label for="fvVideo">YouTube Video ID or Link (optional)</label>
+            <input type="text" id="fvVideo" placeholder="e.g. z-N2Q0Po2c0" />
+          </div>
+          <div class="connect-form__actions">
+            <button type="submit" class="btn btn--primary">Save &amp; Preview on Site</button>
+            <button type="button" class="btn btn--outline" id="copyFvRow">Copy Google Sheet Row</button>
+          </div>
+        </form>
+
+        <div class="output-box" id="sheetRowPreview" hidden>
+          <strong>Ready to paste into your Google Sheet:</strong>
+          <pre id="sheetRowText"></pre>
+        </div>
+
+        <div class="saved-list" id="savedPreviewList" aria-live="polite"></div>
+      </section>
+
+      <aside class="studio-card">
+        <h2>How Live Zero-Code Updates Work</h2>
+        <p class="studio-sub">No developer needed once deployed via GitHub Pages (free).</p>
+
+        <div class="guide-step">
+          <strong>1. Design in Canva as usual</strong>
+          <p>Create your monthly newsletter in Canva, click <em>Share &rarr; Public view link</em>, and copy the link. Our site automatically turns it into an interactive reader.</p>
+        </div>
+        <div class="guide-step">
+          <strong>2. Paste 1 row in Google Sheets</strong>
+          <p>Keep one Google Sheet with tabs <code>Stats</code>, <code>Appeals</code>, <code>Newsletters</code>, <code>FieldVisits</code>, <code>Press</code>, and <code>Volunteers</code>. Publish each tab as CSV and paste the URLs once in <code>js/config.js</code> (or connect AppSheet).</p>
+        </div>
+        <div class="guide-step">
+          <strong>3. Automatic updates everywhere</strong>
+          <p>Whenever a volunteer adds a row — or updates an existing Canva design — the live DoctorNet India site updates automatically with zero code edits.</p>
+        </div>
+        <div class="studio-guide-actions">
+          <a href="impact.html#newsletters" class="btn btn--primary btn--sm">View Live Site Preview &rarr;</a>
+          <button type="button" class="btn btn--outline btn--sm" id="clearLocalBtn">Clear Local Previews</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

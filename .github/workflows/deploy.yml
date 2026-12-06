@@ -1,0 +1,85 @@
+name: Validate & Deploy DoctorNet India to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    name: Validate HTML, CSS, JS & Links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run site integrity & syntax checks
+        run: node scripts/validate-site.mjs
+
+  deploy:
+    name: Deploy Live Endpoint (GitHub Pages)
+    needs: validate
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Stage production static bundle
+        run: |
+          mkdir -p dist
+          cp *.html dist/
+          cp .nojekyll dist/
+          cp -r css js assets dist/
+          ls -la dist/
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Publish live endpoint summary
+        run: |
+          URL="${{ steps.deployment.outputs.page_url }}"
+          echo "Live Endpoint: ${URL}"
+          {
+            echo "## DoctorNet India — Live Deployment"
+            echo ""
+            echo "**Live Endpoint:** ${URL}"
+            echo ""
+            echo "| Page | URL |"
+            echo "| --- | --- |"
+            echo "| Home | ${URL} |"
+            echo "| About Us & Volunteers | ${URL}about.html |"
+            echo "| Our Work & 25+ Districts | ${URL}work.html |"
+            echo "| Impact, Newsletters & Press | ${URL}impact.html |"
+            echo "| Urgent Appeals & Donate | ${URL}appeals.html |"
+            echo "| Contact & Collaborate | ${URL}contact.html |"
+            echo "| Volunteer Update Studio | ${URL}update.html |"
+          } >> "$GITHUB_STEP_SUMMARY"

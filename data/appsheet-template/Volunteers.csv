@@ -1,0 +1,33 @@
+ID,Status,Name,Group,Role
+VOL-01,Active,Rajalakshmi,Patient Navigation & Insurance,Active Appeals & Cancer Coordination
+VOL-02,Active,Santhosh,Patient Navigation & Insurance,Hospital Accompaniment
+VOL-03,Active,Rajesh,Patient Navigation & Insurance,Govt. Hospitals & Insurance
+VOL-04,Active,Shayam,Patient Navigation & Insurance,Registration & Blood Donors
+VOL-05,Active,Hema,Patient Navigation & Insurance,Follow-up & Handover
+VOL-06,Active,Navaneethan,Patient Navigation & Insurance,Logistics & Interpretation
+VOL-07,Active,Gobika,Patient Navigation & Insurance,Patient Onboarding
+VOL-08,Active,Yuvashree,Patient Navigation & Insurance,Post-Treatment Follow-up
+VOL-09,Active,Keerthana,Patient Navigation & Insurance,CMCHIS & Ayushman Bharat Forms
+VOL-10,Active,Paramu,Patient Navigation & Insurance,Village Transport & Accompaniment
+VOL-11,Memorial,Mrs. Kalpana,Renal Support Group,In Loving Memory — 6 years backbone of renal group
+VOL-12,Active,Visalakshi,Renal Support Group,Counseling & Check-ins
+VOL-13,Active,Geetha,Renal Support Group,Dialysis Group Support
+VOL-14,Active,Ranganayaki,Renal Support Group,Dialysis Follow-up & Moral Support
+VOL-15,Active,Padma,Renal Support Group,Multi-Group Support
+VOL-16,Active,Rajalakshmi,Cancer Support Group,Case Coordination & Appeals
+VOL-17,Active,Sangeetha,Cancer Support Group,Hospitalization & Recovery Support
+VOL-18,Active,Deepa,Cancer Support Group,Chennai & Coimbatore Cancer Care
+VOL-19,Active,Mahisha,Cancer Support Group,Chemotherapy Check-ins
+VOL-20,Active,Brindha,Cancer Support Group,Diagnosis-to-Recovery Support
+VOL-21,Active,Lavanya,Differently Abled Support,Group Facilitator & Livelihoods
+VOL-22,Active,Ashwini,Differently Abled Support,Rehabilitation & Govt. Welfare Schemes
+VOL-23,Active,Padma,Differently Abled Support,Peer Support
+VOL-24,Active,Selva,"Field, Tribal & School Outreach",Rural Partner Liaison
+VOL-25,Active,Ramesh,"Field, Tribal & School Outreach",Coimbatore Outreach
+VOL-26,Active,Madhankumar,"Field, Tribal & School Outreach",Nilgiris & Kodaikanal Tribal Hospitals
+VOL-27,Active,Angai,"Field, Tribal & School Outreach",Village Health Workers
+VOL-28,Active,Logeshwari,"Field, Tribal & School Outreach",Referral Tracking
+VOL-29,Active,Suriya,"Field, Tribal & School Outreach",Tribal Hospital Navigation
+VOL-30,Active,Elamathi,"Field, Tribal & School Outreach",Rural Referrals
+VOL-31,Active,Marudhu,"Field, Tribal & School Outreach",PHC Liaison
+VOL-32,Active,Janakiraman,"Field, Tribal & School Outreach",Coimbatore Govt. School Health
